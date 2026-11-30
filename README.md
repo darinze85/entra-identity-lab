@@ -2,7 +2,7 @@
 
 A hands-on Microsoft Entra ID lab I built in a personal Microsoft 365 tenant to learn identity and access management: authentication, privileged access, single sign-on, identity protection, governance and hybrid identity. Each topic has its own notes file covering the concepts, what I configured, how I verified it, and what broke along the way.
 
-Companion repo: [intune-endpoint-lab](https://github.com/) covers device management and Conditional Access with device compliance.
+Companion repo: [intune-endpoint-lab](https://github.com/darinze85/intune-endpoint-lab) covers device management and Conditional Access with device compliance.
 
 ## Lab environment
 
