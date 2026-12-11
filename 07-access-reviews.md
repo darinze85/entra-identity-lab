@@ -1,6 +1,6 @@
 # 07 - Access Reviews
 
-Periodic recertification of who has access to what, using Microsoft Entra ID Governance access reviews. This lab reviews group membership (with a guest), then recertifies a privileged role assignment from the PIM lab.
+Periodic recertification of who has access to what, using Microsoft Entra ID Governance access reviews. This lab reviews group membership (with a guest). A role assignment review was configured for the PIM test role but did not start (see the role review section).
 
 ## Concepts
 
@@ -100,20 +100,18 @@ Ava is the useful row. The recommendation was Approve, but with no decision from
 
 ![Group after the review](screenshots/07-group-after.png)
 
-## Role assignment review
-
-> **Status: in progress.** Replace this section once the review runs and the screenshot is captured.
+## Role assignment review (configured, did not run)
 
 Role reviews are created from Privileged Identity Management > Microsoft Entra roles > Access reviews > New, not from the main Access reviews wizard (the main wizard only offered Teams + Groups and Applications in this tenant).
 
-Plan for this review:
+I configured a review for the Helpdesk Administrator role from the PIM lab:
 
-- Role: Helpdesk Administrator only (the role used in the PIM lab). Global Administrator was deliberately excluded because the admin and break-glass accounts hold it.
+- Role: Helpdesk Administrator only. Global Administrator was deliberately excluded because the admin and break-glass accounts hold it.
 - Scope: all users and groups, inactive users only set to False.
 - Reviewer: the admin account. One time.
 - Settings: auto apply **off**, if reviewers don't respond **No change**, justification required. This was deliberate so a test review could not remove the PIM assignments from the earlier lab.
 
-![Role review](screenshots/07-role-review.png)
+**Result: the review stayed on "Not started" for about an hour and never became active**, so no reviewer decisions were made and there are no results to show. I did not find the cause. I did not confirm whether the start or end date was the problem. I stopped there rather than keep recreating it, because the group review above already demonstrates the full workflow. Role reviews remain untested in this lab.
 
 ## Troubleshooting
 
@@ -123,12 +121,13 @@ Plan for this review:
 
 **Role reviews missing from the wizard.** The "Select what to review" dropdown listed only Teams + Groups and Applications. Entra role reviews are created from PIM.
 
-**Role review showed "Not started."** This is a queued state, not an error. Role reviews can lag behind group reviews.
+**Role review stayed on "Not started."** The status is normally a queued state, but it did not change after about an hour. Cause not determined (see the role review section).
 
 **Remove access combined with auto apply is risky.** The portal warns about it. If reviewers do not respond to a review with both settings on, access can be revoked for everyone left undecided, including users the system recommended approving. For production, this combination suits low-risk resources with reliable reviewers. For privileged roles, no change on no response is safer.
 
 ## Not covered
 
+- Running a role assignment review to completion
 - Multi-stage reviews
 - Recurring reviews (only one-time was run)
 - Application access reviews
@@ -142,4 +141,4 @@ Plan for this review:
 - Recommendations help, but the reviewer can override them. Both the override and the justification are recorded.
 - The **no-response action** is the most important setting. It decides what happens when nobody acts.
 - Scope cannot be changed after creation. Check it before you create the review.
-- Privileged role reviews live in PIM, and they should default to a cautious no-response action.
+- Privileged role reviews live in PIM, and they should default to a cautious no-response action. (I configured one but it never started in this tenant, so I have not run one end to end.)
