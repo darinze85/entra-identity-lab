@@ -24,7 +24,7 @@ Companion repo: [intune-endpoint-lab](https://github.com/darinze85/intune-endpoi
 | 4 | Website SSO with Entra (OIDC via Cloudflare Access) | Planned |
 | 5 | SAML SSO for a SaaS app | Planned |
 | 6 | Identity Protection | Planned |
-| 7 | Access reviews (group and role recertification) | ✅ | [07-access-reviews.md](07-access-reviews.md) |
+| 7 | [Access reviews (group and role recertification)](07-access-reviews.md) | ✅ |
 | 8 | Hybrid identity (Active Directory sync to Entra) | Planned |
 
 ## Skills covered
