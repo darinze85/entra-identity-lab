@@ -22,7 +22,7 @@ Companion repo: [intune-endpoint-lab](https://github.com/darinze85/intune-endpoi
 | 2 | [External identities (B2B guests)](02-external-identities.md) | ✅ |
 | 3 | [Privileged Identity Management](03-privileged-identity-management.md) | ✅ |
 | 4 | Website SSO with Entra (OIDC via Cloudflare Access) | Planned |
-| 5 | SAML SSO for a SaaS app | Planned |
+| 5 | [SAML SSO for a SaaS app](05-saml-sso-saas-app.md) | ✅ |
 | 6 | Identity Protection | Planned |
 | 7 | [Access reviews (group and role recertification)](07-access-reviews.md) | ✅ |
 | 8 | Hybrid identity (Active Directory sync to Entra) | Planned |
