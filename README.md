@@ -25,11 +25,10 @@ Companion repo: [intune-endpoint-lab](https://github.com/darinze85/intune-endpoi
 | 5 | [SAML SSO for a SaaS app](05-saml-sso-saas-app.md) | ✅ |
 | 6 | Identity Protection | Planned |
 | 7 | [Access reviews (group and role recertification)](07-access-reviews.md) | ✅ |
-| 8 | Hybrid identity (Active Directory sync to Entra) | Planned |
 
 ## Skills covered
 
-Microsoft Entra ID · Authentication methods and MFA · B2B collaboration · Privileged Identity Management · SAML and OIDC single sign-on · Identity Protection · Entitlement management · Access reviews · Lifecycle workflows · Hybrid identity · Microsoft Graph PowerShell
+Microsoft Entra ID · Authentication methods and MFA · B2B collaboration · Privileged Identity Management · SAML and OIDC single sign-on · Identity Protection · Entitlement management · Access reviews · Lifecycle workflows · Microsoft Graph PowerShell
 
 ## Notes
 
