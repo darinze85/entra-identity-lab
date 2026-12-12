@@ -109,7 +109,7 @@ The enforced policy `CA-Require-Compliant-Device` was enabled and its user and r
 
 ### Cleanup
 
-I dismissed the test user's risk (I did not reset her password; she was not actually compromised), set both new policies to **Off**, and kept the Tor Browser installed.
+I dismissed the test user's risk (I did not reset her password; she was not actually compromised) and set both new policies to **Off**.
 
 ## Troubleshooting
 
