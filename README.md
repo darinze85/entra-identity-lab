@@ -23,7 +23,7 @@ Companion repo: [intune-endpoint-lab](https://github.com/darinze85/intune-endpoi
 | 3 | [Privileged Identity Management](03-privileged-identity-management.md) | ✅ |
 | 4 | Website SSO with Entra (OIDC via Cloudflare Access) | Planned |
 | 5 | [SAML SSO for a SaaS app](05-saml-sso-saas-app.md) | ✅ |
-| 6 | Identity Protection | Planned |
+| 6 | [Identity Protection]((06-identity-protection.md)  | ✅  |
 | 7 | [Access reviews (group and role recertification)](07-access-reviews.md) | ✅ |
 
 ## Skills covered
