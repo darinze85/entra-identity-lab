@@ -1,6 +1,6 @@
 # Entra Identity Lab
 
-A hands-on Microsoft Entra ID lab I built in a personal Microsoft 365 tenant to learn identity and access management: authentication, privileged access, single sign-on, identity protection, governance and hybrid identity. Each topic has its own notes file covering the concepts, what I configured, how I verified it, and what broke along the way.
+A hands-on Microsoft Entra ID lab I built in a personal Microsoft 365 tenant to learn identity and access management: authentication, privileged access, single sign-on, identity protection and governance. Each topic has its own notes file covering the concepts, what I configured, how I verified it, and what broke along the way.
 
 Companion repos: 
 - [intune-endpoint-lab](https://github.com/darinze85/intune-endpoint-lab) covers device management and Conditional Access with device compliance.
@@ -13,7 +13,6 @@ Companion repos:
 | Tenant | Personal Microsoft 365 tenant with custom domain `blanny.us` |
 | Licensing | Microsoft 365 E5 (trial), including Microsoft Entra ID P2 |
 | Website | `blanny.us`, a static site on Cloudflare Pages |
-| Hypervisor | Hyper-V on a Windows 11 laptop (`AQABA`), for the on-premises AD domain controller |
 | Admin workstation | MacBook Air (M1): Entra admin center and Microsoft Graph PowerShell |
 
 ## Topics
@@ -30,7 +29,7 @@ Companion repos:
 
 ## Skills covered
 
-Microsoft Entra ID · Authentication methods and MFA · B2B collaboration · Privileged Identity Management · SAML and OIDC single sign-on · Identity Protection · Entitlement management · Access reviews · Lifecycle workflows · Microsoft Graph PowerShell
+Microsoft Entra ID · Authentication methods and MFA · B2B collaboration · Privileged Identity Management · SAML and OIDC single sign-on · Identity Protection · Access reviews · Microsoft Graph PowerShell
 
 ## Notes
 
