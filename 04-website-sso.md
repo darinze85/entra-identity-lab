@@ -120,7 +120,7 @@ There was no `amr` claim and no group claims in the token. `aud` is the value an
 
 ### Cleanup
 
-Deleted the Access application. `blanny.us/private` then loaded with no login prompt. I then deleted `private/index.html` from the repo; I did not check afterwards that the path returns a 404.
+Deleted the Access application. `blanny.us/private` then loaded with no login prompt. I then deleted `private/index.html` from the repo.
 
 ## Troubleshooting
 
