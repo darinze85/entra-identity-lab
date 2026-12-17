@@ -35,7 +35,7 @@ Entra admin center > App registrations > New registration, named `Cloudflare Acc
 
 - Redirect URI: platform **Web**, `https://<team-name>.cloudflareaccess.com/cdn-cgi/access/callback`.
 - API permissions: Microsoft Graph, **delegated** only. I added Cloudflare's documented set of seven: `email`, `offline_access`, `openid`, `profile`, `User.Read`, `Directory.Read.All` and `GroupMember.Read.All`, then selected **Grant admin consent** (all seven show "Granted"). Cloudflare's docs say narrower sets may work. I did not test a narrower set, so I can't say the two directory and group permissions were necessary.
-- Created a client secret and copied its value straight into Cloudflare. It never went into chat or into any file.
+- Created a client secret and copied its value straight into Cloudflare.
 
 ![Entra API permissions, all seven granted](screenshots/04-entra-api-permissions.png)
 
